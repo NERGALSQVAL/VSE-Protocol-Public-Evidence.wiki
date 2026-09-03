@@ -1,26 +1,20 @@
-# VSE Protocol Wiki
+# VSE Protocol
 
 > **Machine-verifiable renewable-energy evidence infrastructure.**
 
 **Current release:** `v1.1.0-beta.1_PROTOCOL`  
-**Baseline:** `v1.0.0-beta.1_BASELINE`  
-**Status:** Test-ready development release  
-**Production certification:** Not production-certified
+**Status:** Test-ready development release · Not production-certified
 
----
-
-## What Is VSE?
-
-VSE Protocol is an automated verification infrastructure designed to transform authenticated renewable-energy production telemetry into deterministic, auditable, single-use digital energy proofs.
+VSE Protocol transforms authenticated renewable-energy production data into deterministic, auditable, single-use digital energy proofs.
 
 ```text
-PHYSICAL ENERGY ASSET
+PHYSICAL ENERGY
         ↓
-MANUFACTURER-AUTHORITATIVE DATA
+AUTHORITATIVE MACHINE DATA
         ↓
 RAW EVIDENCE
         ↓
-DETERMINISTIC VALIDATION
+VALIDATION
         ↓
 AUDIT CHAIN
         ↓
@@ -29,3 +23,19 @@ VSE UNIT
 RETIREMENT
         ↓
 MACHINE-VERIFIABLE PROOF
+```
+
+## I AM THE MATH.
+
+No administrator, buyer, producer, reviewer, partner, or commercial relationship can override failed mathematical validation.
+
+> **NO EVIDENCE = NO VERIFIED UNIT = NO VALID PROOF**
+
+[**Read the Overview →**](Overview)
+
+---
+
+**VSE PROTOCOL · VERIFY. PROVE. RETIRE.**
+
+Copyright © 2026 Tamás Varga ("NERGAL") / VSE Protocol  
+All Rights Reserved
